@@ -65,3 +65,7 @@ The app is not directed at children and collects no data from anyone, including 
 Material changes will be published here with an updated version number and date. The
 in-app link in each released version points at the policy as it stood when that version
 shipped.
+
+## Contact
+
+See [contact details](https://github.com/florida117/Station-Stats-NI-Help/blob/main/contact-details.md)
