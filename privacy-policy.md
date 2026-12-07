@@ -1,10 +1,11 @@
-# Privacy Policy — Station Stats NI
+# Privacy Policy — Train Times NI
 
-**Version 2.0 · 11 August 2026**
+**Version 2.1 · 7 December 2026**
 
-Applies to the Station Stats NI apps for iOS, iPadOS, watchOS and Android.
+Applies to the Train Times NI apps for iOS, iPadOS, watchOS and Android. The app was
+called Station Stats NI before version 2026.8.
 
-Station Stats NI is an independent, unofficial app developed by Kurtis Bell. It is not
+Train Times NI is an independent, unofficial app developed by Kurtis Bell. It is not
 produced or published by Translink or NI Railways, and is not endorsed by or affiliated
 with them.
 
@@ -22,10 +23,14 @@ settings are stored **on your device**. They are not transmitted to the develope
 On iOS, iPadOS and watchOS, favourites also sync across your own Apple devices through
 iCloud key-value storage. That sync happens inside your personal iCloud account, which is
 controlled by you and governed by Apple's privacy policy — the developer has no access to
-it and cannot see its contents. The Android app has no equivalent sync; its data stays on
-the one device.
+it and cannot see its contents.
 
-Uninstalling the app removes this data from the device.
+The Android app has no equivalent sync. If backup is turned on for your device, Android may
+include the app's data in the backup in your Google account, which the developer also
+cannot see.
+
+Uninstalling the app removes this data from the device. Copies in your iCloud account or
+device backups are managed in your Apple or Google settings.
 
 ## Data the app sends
 
@@ -62,9 +67,8 @@ The app is not directed at children and collects no data from anyone, including 
 
 ## Changes to this policy
 
-Material changes will be published here with an updated version number and date. The
-in-app link in each released version points at the policy as it stood when that version
-shipped.
+Material changes will be published here with an updated version number and date. From
+version 2026.8, the link in the app always opens the latest version.
 
 ## Contact
 
