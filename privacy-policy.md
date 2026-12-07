@@ -72,4 +72,4 @@ version 2026.8, the link in the app always opens the latest version.
 
 ## Contact
 
-See [contact details](https://github.com/florida117/Station-Stats-NI-Help/blob/main/contact-details.md)
+See [contact details](https://github.com/florida117/Train-Times-NI-Help/blob/main/contact-details.md)
