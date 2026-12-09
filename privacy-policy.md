@@ -59,7 +59,9 @@ request itself.
 - It does not use analytics, crash-reporting or advertising SDKs of any kind.
 - It does not share or sell data to anyone, because it holds none to share.
 
-The Android app requests a single permission: `INTERNET`.
+The Android app requests two permissions, both granted automatically and neither giving
+access to personal data: `INTERNET`, to fetch departures, and `ACCESS_NETWORK_STATE`, to
+tell when you're offline.
 
 ## Children
 
