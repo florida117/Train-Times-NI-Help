@@ -83,8 +83,6 @@ When one starts, it becomes a train you are following, and the section above app
   longer works, or after 60 days at most.
 - **Stop opening the app** and your list is deleted 60 days after the app last sent it.
 
-The server's copy of these lists isn't included in backups, so nothing deleted is kept there.
-
 Removing a train needs an internet connection. If you are offline, the app tells the server
 the next time you open it with a connection.
 
